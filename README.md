@@ -1,4 +1,19 @@
-# MODO: Moment-Optimized Distribution Learning for Pre-Trained Model-Based Class-Incremental Learning
+<div align="center">
+
+<h1>MODO: Moment-Optimized Distribution Learning for Pre-Trained Model-Based Class-Incremental Learning</h1>
+
+Qianding Huang, Yang Liu, Shuaibo Feng, Yu Peijia, Zuoqi Tang, Guangqian Kong, Qi Wang
+
+**Guizhou Provincial Laboratory of Big Data, College of Computer Science and Technology,  
+Guizhou University, Guiyang, Guizhou 550025, China**
+
+*Accepted by AAAI 2027*
+
+</div>
+
+<p align="center">
+  <img src="resources/MODO.png" width="45%">
+</p>
 
 ## ☄️ How to Use
 
@@ -13,21 +28,21 @@ cd MODO
 
 This project uses [uv](https://github.com/astral-sh/uv) for environment management. Key dependencies:
 
-| Package | Version |
-|---|---|
-| python | 3.8 |
-| torch | 1.13.0 |
-| torchvision | 0.14.0 |
-| open-clip-torch | 2.30.0 |
-| numpy | 1.24.4 |
-| scipy | 1.10.1 |
-| scikit-learn | 1.3.2 |
-| pandas | 2.0.3 |
-| timm | 1.0.27 |
-| tqdm | 4.68.3 |
-| pyyaml | 6.0.3 |
-| pillow | 10.4.0 |
-| matplotlib | 3.7.5 |
+```shell
+python          3.8
+torch           1.13.0
+torchvision     0.14.0
+open-clip-torch  2.30.0
+numpy           1.24.4
+scipy           1.10.1
+scikit-learn    1.3.2
+pandas          2.0.3
+timm            1.0.27
+tqdm            4.68.3
+pyyaml          6.0.3
+pillow          10.4.0
+matplotlib      3.7.5
+```
 
 Create the environment with uv:
 
