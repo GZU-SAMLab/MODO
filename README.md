@@ -5,7 +5,7 @@
 ### 🕹️ Clone
 
 ```bash
-git clone https://github.com/QiandingHuang666/MODO-release.git
+git clone https://github.com/GZU-SAMLab/MODO.git
 cd MODO-release
 ```
 
