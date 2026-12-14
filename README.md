@@ -6,7 +6,7 @@
 
 ```bash
 git clone https://github.com/GZU-SAMLab/MODO.git
-cd MODO-release
+cd MODO
 ```
 
 ### 🗂️ Dependencies
